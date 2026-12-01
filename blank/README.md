@@ -21,7 +21,7 @@ For larger projects, you can instead create an `arcadible.md` file to keep your 
 There's no build step: `.arcadible-public/` is the game. `arc serve` runs it as Arcadible does, with its saves, and reloads it as you edit.
 
 ```sh
-arc serve       # the game as Arcadible serves it, framed in a play page, at http://localhost:4100/
+arc serve       # the game as Arcadible serves it, in the Arcadible sandbox, at http://localhost:4100/
 arc deploy      # validate, pack, publish, and wait until it's published
 ```
 

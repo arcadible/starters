@@ -23,7 +23,7 @@ The game is built with [Phaser](https://docs.phaser.io) and [Vite](https://vite.
 ```sh
 npm install
 npm run dev     # a local server that reloads as you edit
-arc serve       # the game as Arcadible serves it, framed in a play page
+arc serve       # the game as Arcadible serves it, in the Arcadible sandbox
 arc deploy      # validate, build, publish, and wait until it's published
 ```
 

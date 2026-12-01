@@ -56,7 +56,7 @@ What games add next, each a small, complete project in https://github.com/arcadi
 ## Commands
 
 ```sh
-arc serve                     # the game as Arcadible serves it, framed in a play page, reloading as you edit; its Game only address is the game alone, for screenshots and checks
+arc serve                     # the game as Arcadible serves it, in the Arcadible sandbox, reloading as you edit; its Game only address is the game alone, for screenshots and checks
 arc validate                  # the checks arc deploy runs, with a link to each broken rule
 arc deploy                    # validate, pack, publish, and wait until it's published
 ```
@@ -70,7 +70,7 @@ The values you publish for the game, such as a daily puzzle or an event's switch
 - **Each version starts with empty browser storage,** since each build has its own origin. Keep what the game remembers between sessions (progress, settings, preferences) in saves, through the Arcadible SDK: the hosted script, in `index.html`'s `<head>`: `<script src="/arcadible/lib/sdk.v1.js"></script>`, which Arcadible and `arc serve` serve. Read them once as the game starts, after `init({ splash: true })`, keep the state in the game, and write at checkpoints. Saves aren't a general key/value store: up to 32, 1 MB together.
 - **Arcadible pauses the game** with `arcadible.on("pause")` when it's hidden, covered, or closing: stop, go quiet, let go of held input, and save, drawing nothing over the game; on `arcadible.on("resume")`, carry on. On Arcadible, it covers `visibilitychange`, so don't listen for that too; off Arcadible, see https://developer.arcadible.com/build/pausing.md.
 - **Startup holds the splash** with `await arcadible.init({ splash: true })` and `await arcadible.splash.hide()`, so Arcadible shows the game's splash until its first frame is drawn. Call `init({ splash: true })` as the code starts, before anything it awaits or schedules for later, or the splash is gone before the game is ready.
-- **The game runs in the Arcadible sandbox,** which `arc serve` reproduces and other local servers don't. Read the runtime limitations before changing how it loads files, stores data, or talks to servers.
+- **The game runs in the Arcadible sandbox,** which `arc serve` reproduces and other local servers don't. Everything it loads (its engine, libraries, fonts, images, and sound) comes from its own build, never a CDN; it reaches only the hosts `client.outbound_hosts` lists; and it opens no frames, popups, native dialogs, or forms. Read https://developer.arcadible.com/references/runtime.md before changing how it loads files, stores data, or talks to servers.
 - **`/arcadible/` is Arcadible's.** Don't put an `arcadible` folder at the root of `deploy_dir`.
 
 ## Rules
