@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@arcadible/sdk": "^1.6.0",
+    "@arcadible/sdk": "^1.7.4",
     "pixi.js": "^8.22.0"
   },
   "devDependencies": {

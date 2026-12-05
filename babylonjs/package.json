@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@arcadible/sdk": "^1.6.0",
+    "@arcadible/sdk": "^1.7.4",
     "@babylonjs/core": "^9.29.0"
   },
   "devDependencies": {

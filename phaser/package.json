@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@arcadible/sdk": "^1.6.0",
+    "@arcadible/sdk": "^1.7.4",
     "phaser": "^4.2.1"
   },
   "devDependencies": {
