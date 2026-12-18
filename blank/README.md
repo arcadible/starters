@@ -4,7 +4,7 @@
 
 ## A memorable tagline.
 
-A brief, plain-text pitch for your game, in a sentence or two. It's shown when your game is featured, and in About when there's no description below.
+A brief, plain-text pitch for your game, in a sentence or two. It's shown in About when there's no description below, and may appear where your game is featured.
 
 ---
 
