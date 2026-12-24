@@ -35,7 +35,8 @@ Read the page that covers what you're changing, every time, rather than relying 
 | `README.md`             | The store page: the title, tagline, bio, and the description between the first and last `---`.                                                                                                                                     |
 | `.arcadible/`           | The store art, with fixed file names.                                                                                                                                                                                              |
 | `index.html`, `main.js` | The game's source, built with Three.js and Vite: `main.js` opens with the recipes, then the game's functions, the loop, the canvas, and last Arcadible's start, pause, and splash, with a `… slot …` comment where your code goes. |
-| `.arcadible-public/`    | The build players load (`workflow.deploy_dir`). Never edit it: `npm run build` replaces it.                                                                                                                                        |
+| `public/`               | Files the game loads by their address, such as a model, a texture, or a sound. Make it when you need one: Vite copies it into the build, so `public/models/ship.glb` loads from `"models/ship.glb"`.                               |
+| `.arcadible-public/`    | The build players load (`workflow.deploy_dir`). Never edit it, or put a file in it: `npm run build` replaces it.                                                                                                                   |
 
 ## Recipes
 

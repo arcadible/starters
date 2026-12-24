@@ -20,6 +20,8 @@ For larger projects, you can instead create an `arcadible.md` file to keep your 
 
 The game is built with [Babylon.js](https://doc.babylonjs.com) and [Vite](https://vite.dev), into `.arcadible-public/`. It needs Node.js 22.12 or later, as Vite does.
 
+A file the game loads by its address, such as a model, a texture, or a sound, goes in a `public/` folder beside `index.html`, which Vite copies into the build: `public/models/ship.glb` loads from `"models/ship.glb"`. Never put one in `.arcadible-public/`: each build empties it.
+
 ```sh
 npm install
 npm run dev     # a local server that reloads as you edit
