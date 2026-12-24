@@ -18,7 +18,7 @@ For larger projects, you can instead create an `arcadible.md` file to keep your 
 
 ## Develop
 
-The game is built with [Babylon.js](https://doc.babylonjs.com) and [Vite](https://vite.dev), into `.arcadible-public/`.
+The game is built with [Babylon.js](https://doc.babylonjs.com) and [Vite](https://vite.dev), into `.arcadible-public/`. It needs Node.js 22.12 or later, as Vite does.
 
 ```sh
 npm install
